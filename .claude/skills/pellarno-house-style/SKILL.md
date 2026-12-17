@@ -24,7 +24,7 @@ Reference: chanel.com and givenchy.com. Photography carries the page; the type s
 
 ## Copy
 - Su misura (custom design and making) is the centre of the site.
-- The houses are always in the past tense: "Houses we have produced for".
+- No house names or logos on the site; past work appears only as the "From past productions" photo archive.
 - One Italian label, one English heading, one or two plain sentences.
 
 ## Motion

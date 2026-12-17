@@ -130,14 +130,9 @@ figcaption { margin-top: .9rem; font: 700 .9375rem/1.4 var(--sans); letter-spaci
 .a5 { grid-column: span 6; } .a5 img { aspect-ratio: 21/8; }
 @media (max-width: 860px) { .atelier__grid { grid-template-columns: 1fr 1fr; } .a1, .a5 { grid-column: span 2; } .a2 { grid-column: span 2; grid-row: auto; } .a2 img { aspect-ratio: 4/5; } .a3, .a4 { grid-column: span 1; } }
 
-/* ---------- maisons ---------- */
-.maisons { padding: clamp(6rem, 14vh, 9rem) var(--pad); }
-.logos { display: grid; grid-template-columns: repeat(6, 1fr); align-items: center; border-block: 1px solid rgba(20,18,16,.16); }
-.logos li { display: flex; align-items: center; justify-content: center; padding: clamp(2rem, 5vh, 3.25rem) 1rem; }
-.logos li + li { border-left: 1px solid rgba(20,18,16,.12); }
-.logos svg { height: calc(clamp(15px, 1.5vw, 24px) * var(--k, 1)); width: auto; max-width: 100%; }
-@media (max-width: 860px) { .logos { grid-template-columns: repeat(2, 1fr); } .logos li + li { border-left: 0; } .logos li { border-bottom: 1px solid rgba(20,18,16,.12); } .logos li:nth-child(even) { border-left: 1px solid rgba(20,18,16,.12); } }
-.archive__label { margin: clamp(4rem, 10vh, 6rem) 0 1.5rem; text-align: center; color: var(--soft); }
+/* ---------- archivio ---------- */
+.archivio { padding: clamp(6rem, 14vh, 9rem) var(--pad); }
+.archive__label { margin: 0 0 1.5rem; text-align: center; color: var(--soft); }
 .archive { display: grid; grid-template-columns: repeat(9, 1fr); gap: .75rem; }
 .archive img { aspect-ratio: 3/4; }
 @media (max-width: 1000px) { .archive { grid-template-columns: repeat(3, 1fr); } }
